@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "个人云盘",
+  "version": "1.0.0",
+  "category": "办公",
+  "tags": [
+    "个人云盘",
+    "文件管理",
+    "去重",
+    "限时分享"
+  ],
+  "summary": "文件上传自动去重，回收站与限时分享码",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

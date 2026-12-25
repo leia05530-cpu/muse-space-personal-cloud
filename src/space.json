@@ -1,0 +1,8 @@
+{
+  "description": "文件上传去重回收站限时分享",
+  "entry": "client/dist/index.html",
+  "name": "个人云盘",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "personal-cloud"
+}
